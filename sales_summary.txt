@@ -1,0 +1,12 @@
+Car Sales Summary Report
+=========================
+Swift (Maruti): 150 units sold at ₹600000
+Baleno (Maruti): 120 units sold at ₹800000
+i20 (Hyundai): 100 units sold at ₹900000
+City (Honda): 90 units sold at ₹1100000
+Creta (Hyundai): 80 units sold at ₹1500000
+Swift (Maruti): 180 units sold at ₹600000
+i20 (Hyundai): 130 units sold at ₹900000
+City (Honda): 70 units sold at ₹1100000
+Creta (Hyundai): 90 units sold at ₹1500000
+Baleno (Maruti): 150 units sold at ₹800000

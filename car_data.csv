@@ -1,0 +1,11 @@
+Car,Brand,Price,Units_Sold,Month
+Swift,Maruti,600000,150,January
+Baleno,Maruti,800000,120,January
+i20,Hyundai,900000,100,January
+City,Honda,1100000,90,January
+Creta,Hyundai,1500000,80,January
+Swift,Maruti,600000,180,February
+i20,Hyundai,900000,130,February
+City,Honda,1100000,70,February
+Creta,Hyundai,1500000,90,February
+Baleno,Maruti,800000,150,February
